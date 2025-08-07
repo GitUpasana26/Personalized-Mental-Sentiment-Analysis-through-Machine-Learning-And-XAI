@@ -1,0 +1,2 @@
+# Personalized-Mental-Sentiment-Analysis-through-Machine-Learning-And-XAI
+Classifies mental health-related text using machine learning models (Logistic Regression, Naive Bayes, Decision Tree, Random Forest) with TF-IDF features. Uses LIME for explainable predictions. Built in Python with scikit-learn and lime. Offers a simple, interpretable approach to sentiment analysis in mental health contexts.
